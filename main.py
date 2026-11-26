@@ -9,7 +9,7 @@ import os
 
 JOKE = (
     "I bought a smart mirror that compliments me every morning; "
-    "yesterday it paused, sighed, and said, 'You look... rested.'"
+    "yesterday it paused, sighed, and said, 'You look... alive.'"
 )
 
 
